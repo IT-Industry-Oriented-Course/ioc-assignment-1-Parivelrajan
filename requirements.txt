@@ -1,0 +1,6 @@
+langchain
+huggingface_hub
+fastapi
+uvicorn
+pydantic
+requests
